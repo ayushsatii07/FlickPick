@@ -274,10 +274,8 @@ The `movie.service.js` layer is designed to allow seamless database addition wit
 
 ## 👨‍💻 Author
 
-Your Name
+Ayush Sati
 Full Stack Developer
 Movie Enthusiast 🎬
 
 ---
-
-Just tell me which version you want next.
